@@ -1,45 +1,52 @@
 # Free Raycast Pro referral codes
 
-Get a 30-day Raycast Pro trial with one of the referral codes below.
+Try Raycast Pro free for 30 days on macOS, Windows, and iPhone. Sign in with the same Raycast account on each device to use your Pro features across platforms.
 
-> 🔥 **10 codes available**
->
-> **Last updated:** September 23, 2026
+**Last updated:** November 30, 2026
 
-## Available codes
+## Latest referral links
 
-| # | Code | Referral link | Status |
-|---:|---|---|---|
-| 1 | `9f78ed4c` | [Claim 30 days free →](https://www.raycast.com/hey/9f78ed4c) | ✅ Available |
-| 2 | `6ea98ada` | [Claim 30 days free →](https://www.raycast.com/hey/6ea98ada) | ✅ Available |
-| 3 | `623b1859` | [Claim 30 days free →](https://www.raycast.com/hey/623b1859) | ✅ Available |
-| 4 | `309c2c47` | [Claim 30 days free →](https://www.raycast.com/hey/309c2c47) | ✅ Available |
-| 5 | `c79c3850` | [Claim 30 days free →](https://www.raycast.com/hey/c79c3850) | ✅ Available |
-| 6 | `32fc8f15` | [Claim 30 days free →](https://www.raycast.com/hey/32fc8f15) | ✅ Available |
-| 7 | `3c72f66f` | [Claim 30 days free →](https://www.raycast.com/hey/3c72f66f) | ✅ Available |
-| 8 | `20ef038d` | [Claim 30 days free →](https://www.raycast.com/hey/20ef038d) | ✅ Available |
-| 9 | `40bf4e5e` | [Claim 30 days free →](https://www.raycast.com/hey/40bf4e5e) | ✅ Available |
-| 10 | `8abad031` | [Claim 30 days free →](https://www.raycast.com/hey/8abad031) | ✅ Available |
+| Invite | Referral link |
+| --- | --- |
+| 1 | [Claim a 30-day Raycast Pro trial](https://raycast.com/hey/af5d4fdd9c7d34d0d9c5c078820bf981) |
+| 2 | [Claim a 30-day Raycast Pro trial](https://raycast.com/hey/74927ebc2ffb57c9e034146000b212bb) |
 
-Each referral code can be used only once and is available on a first-come, first-served basis.
+Each link can be redeemed once. If Raycast says a code is invalid or already used, try another link.
 
-## What you get
+<details>
+<summary>Previously shared referral links</summary>
 
-No credit card is required to start. Your 30-day trial includes:
+These links may already have been redeemed.
 
-- Raycast AI
-- Cloud Sync
-- Custom Themes
-- Other Raycast Pro features
+| Code | Referral link |
+| --- | --- |
+| `9f78ed4c` | [Try this referral link](https://www.raycast.com/hey/9f78ed4c) |
+| `6ea98ada` | [Try this referral link](https://www.raycast.com/hey/6ea98ada) |
+| `623b1859` | [Try this referral link](https://www.raycast.com/hey/623b1859) |
+| `309c2c47` | [Try this referral link](https://www.raycast.com/hey/309c2c47) |
+| `c79c3850` | [Try this referral link](https://www.raycast.com/hey/c79c3850) |
+| `32fc8f15` | [Try this referral link](https://www.raycast.com/hey/32fc8f15) |
+| `3c72f66f` | [Try this referral link](https://www.raycast.com/hey/3c72f66f) |
+| `20ef038d` | [Try this referral link](https://www.raycast.com/hey/20ef038d) |
+| `40bf4e5e` | [Try this referral link](https://www.raycast.com/hey/40bf4e5e) |
+| `8abad031` | [Try this referral link](https://www.raycast.com/hey/8abad031) |
 
-## How it works
+</details>
 
-1. Choose an available code.
-2. Sign up or log in to Raycast.
-3. Start your 30-day Raycast Pro trial.
+## Where to use Raycast
+
+- **macOS** for app launching, clipboard history, window management, and extensions. [Download for Mac](https://www.raycast.com/)
+- **Windows 10 and 11** for app launching, file search, and productivity tools. [Download for Windows](https://www.raycast.com/windows)
+- **iPhone** for Notes, Snippets, Quicklinks, and the Raycast keyboard. [Download on the App Store](https://apps.apple.com/app/id6503428327)
+
+## How to start your trial
+
+1. Open a referral link above.
+2. Follow the steps on Raycast to sign in or create an account and start your trial.
+3. Use the same Raycast account on each device you want to try.
+
+Pro includes Raycast AI and Cloud Sync. Features vary by platform. [See Raycast plans and features](https://www.raycast.com/pricing)
 
 ## Referral disclosure
 
-If you complete the trial and become an active Raycast Pro subscriber, I may receive a $10 Raycast account credit.
-
-[Learn more about Raycast](https://www.raycast.com)
+If you complete the trial and become a paying Raycast Pro subscriber, I may receive a $10 Raycast account credit.
