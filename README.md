@@ -14,22 +14,22 @@ Try Raycast Pro free for 30 days on macOS, Windows, and iPhone. Sign in with the
 Each link can be redeemed once. If Raycast says a code is invalid or already used, try another link.
 
 <details>
-<summary>Previously shared referral links</summary>
+<summary>Used referral codes</summary>
 
-These links may already have been redeemed.
+These 10 codes have already been redeemed.
 
-| Code | Referral link |
+| Code | Status |
 | --- | --- |
-| `9f78ed4c` | [Try this referral link](https://www.raycast.com/hey/9f78ed4c) |
-| `6ea98ada` | [Try this referral link](https://www.raycast.com/hey/6ea98ada) |
-| `623b1859` | [Try this referral link](https://www.raycast.com/hey/623b1859) |
-| `309c2c47` | [Try this referral link](https://www.raycast.com/hey/309c2c47) |
-| `c79c3850` | [Try this referral link](https://www.raycast.com/hey/c79c3850) |
-| `32fc8f15` | [Try this referral link](https://www.raycast.com/hey/32fc8f15) |
-| `3c72f66f` | [Try this referral link](https://www.raycast.com/hey/3c72f66f) |
-| `20ef038d` | [Try this referral link](https://www.raycast.com/hey/20ef038d) |
-| `40bf4e5e` | [Try this referral link](https://www.raycast.com/hey/40bf4e5e) |
-| `8abad031` | [Try this referral link](https://www.raycast.com/hey/8abad031) |
+| `9f78ed4c` | Used |
+| `6ea98ada` | Used |
+| `623b1859` | Used |
+| `309c2c47` | Used |
+| `c79c3850` | Used |
+| `32fc8f15` | Used |
+| `3c72f66f` | Used |
+| `20ef038d` | Used |
+| `40bf4e5e` | Used |
+| `8abad031` | Used |
 
 </details>
 
