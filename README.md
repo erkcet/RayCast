@@ -13,26 +13,6 @@ Try Raycast Pro free for 30 days on macOS, Windows, and iPhone. Sign in with the
 
 Each link can be redeemed once. If Raycast says a code is invalid or already used, try another link.
 
-<details>
-<summary>Used referral codes</summary>
-
-These 10 codes have already been redeemed.
-
-| Code | Status |
-| --- | --- |
-| `9f78ed4c` | Used |
-| `6ea98ada` | Used |
-| `623b1859` | Used |
-| `309c2c47` | Used |
-| `c79c3850` | Used |
-| `32fc8f15` | Used |
-| `3c72f66f` | Used |
-| `20ef038d` | Used |
-| `40bf4e5e` | Used |
-| `8abad031` | Used |
-
-</details>
-
 ## Where to use Raycast
 
 - **macOS** for app launching, clipboard history, window management, and extensions. [Download for Mac](https://www.raycast.com/)
